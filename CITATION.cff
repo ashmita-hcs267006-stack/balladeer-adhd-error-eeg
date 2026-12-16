@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Scalp Rhythms and Gaze Around Attentional Errors in Children with and without ADHD: A Multimodal Analysis of the BALLADEER Dataset"
+type: software
+authors:
+  - family-names: Prasad
+    given-names: Ashmita
+  - family-names: Tarai
+    given-names: Priyanka
+date-released: 2026-12-12
+version: 0.1.0
+license: MIT
+abstract: "Analysis code for an exploratory study of EEG and eye-tracking around commission and omission errors in the BALLADEER ADHD dataset."
+keywords: [ADHD, EEG, eye tracking, attentional errors, computational neuroscience]

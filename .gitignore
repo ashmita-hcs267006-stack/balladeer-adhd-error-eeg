@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Raw data must never be committed (BALLADEER is large and has its own licence/terms)
+data/
+*.edf
+*.bdf
+UB*/
+
+# Outputs are regenerated; only the demo figures under docs/figures are tracked
+results/
+.DS_Store
+Thumbs.db
